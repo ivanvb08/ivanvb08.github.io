@@ -1,149 +1,212 @@
+/* Reseteo los estilos por defecto del navegador */
+* {
+  margin: 0; /* Quito los márgenes que vienen por defecto */
+  padding: 0; /* Quito los rellenos por defecto */
+  box-sizing: border-box; /* Para que el padding y el borde no agranden las cajas */
+}
 
+/* Estilos generales de la página */
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  background-color: #faf6f0; /* Color crema suave de fondo */
-  color: #2b2118;            /* Marrón oscuro fácil de leer */
-  margin: 0;
-  padding: 0;
-  line-height: 1.5;
+  font-family: "Poppins", Arial, sans-serif; /* Pongo la fuente que he cargado de Google Fonts */
+  font-size: 1rem; /* Tamaño de letra normal en rem */
+  background-color: #faf6f0; /* Color crema claro de fondo en hexadecimal */
+  color: rgb(43, 33, 24); /* Color marrón oscuro para el texto en RGB */
+  line-height: 1.5; /* Separo un poco las líneas para que se lea mejor */
 }
 
-/* Cabecera */
+/* Cabecera del restaurante */
 header {
-  background-color: #8c2d19; /* Rojo terracota estilo restaurante */
-  color: #ffffff;
-  text-align: center;
-  padding: 20px;
+  background-color: oklch(43% 0.14 32); /* Color terracota en OKLCH para la cabecera */
+  color: #ffffff; /* Letras en blanco en hexadecimal */
+  text-align: center; /* Centro el título y el contenido */
+  padding: 1.5rem; /* Espacio por dentro de la cabecera */
+  margin-bottom: 1rem; /* Separación por debajo con el menú */
+  border-bottom: 0.25rem solid rgb(107, 32, 16); /* Línea inferior más oscura en RGB */
 }
 
+/* Imagen dentro de la cabecera */
 header img {
-  max-width: 100%;
-  height: auto;
-  border-radius: 8px;
-  margin-top: 12px;
+  max-width: 100%; /* Para que la foto no se salga de la pantalla */
+  height: auto; /* Mantengo la proporción de la imagen */
+  border-radius: 0.5rem; /* Redondeo un poco las esquinas */
+  margin-top: 0.75rem; /* La separo un poco del título */
 }
 
-/* Menú de navegación */
+/* Barra de navegación */
 nav {
-  background-color: #f0e4d7;
-  padding: 12px;
-  text-align: center;
-  border-bottom: 2px solid #d8c3ad;
+  background-color: rgb(240, 228, 215); /* Fondo crema algo más oscuro en RGB */
+  padding: 0.75rem 1rem; /* Espacio interior arriba/abajo y a los lados */
+  text-align: center; /* Centro los enlaces del menú */
+  border-bottom: 0.125rem solid #d8c3ad; /* Borde inferior en hexadecimal */
 }
 
+/* Lista del menú */
 nav ul {
-  list-style: none; /* Quita los puntos de la lista */
-  margin: 0;
-  padding: 0;
+  list-style: none; /* Quito los puntos de la lista en el menú */
+  margin: 0; /* Sin margen */
+  padding: 0; /* Sin relleno */
 }
 
+/* Elementos de la lista del menú */
 nav li {
-  display: inline-block; /* Pone los enlaces en horizontal */
-  margin: 5px 10px;
+  display: inline-block; /* Pongo los enlaces uno al lado del otro */
+  margin: 0.25rem 0.6em; /* Separo los botones entre sí usando rem y em */
 }
 
+/* Enlaces del menú */
 nav a {
-  text-decoration: none;
-  color: #8c2d19;
-  font-weight: bold;
-  padding: 6px 10px;
-  border-radius: 5px;
+  text-decoration: none; /* Quito el subrayado típico de los enlaces */
+  color: oklch(43% 0.14 32); /* Color terracota en OKLCH */
+  font-weight: bold; /* Pongo el texto en negrita */
+  padding: 0.4em 0.75em; /* Le doy espacio interior para que parezca un botón */
+  border-radius: 0.3em; /* Redondeo las esquinas */
 }
 
+/* Efecto cuando paso el ratón por encima de un enlace del menú */
 nav a:hover {
-  background-color: #8c2d19;
-  color: #ffffff;
+  background-color: oklch(43% 0.14 32); /* Cambio el fondo a terracota */
+  color: #ffffff; /* Cambio la letra a blanco */
 }
 
-/* Contenido principal */
+/* Bloque principal usando el modelo de cajas */
 main {
-  max-width: 850px;
-  margin: 25px auto; /* Centra el bloque y deja espacio arriba/abajo */
-  padding: 20px;
-  background-color: #ffffff;
-  border-radius: 8px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  max-width: 52rem; /* Limito el ancho máximo para que no quede muy estirado */
+  margin: 1.5rem auto; /* Centro el bloque en la pantalla y dejo margen arriba y abajo */
+  padding: 1.25rem; /* Espacio interior del contenedor */
+  background-color: #ffffff; /* Fondo blanco en hexadecimal */
+  border: 0.125rem solid #e6d5c3; /* Borde fino alrededor de la caja */
+  border-radius: 0.5rem; /* Esquinas redondeadas */
 }
 
+/* Títulos secundarios */
 h2 {
-  color: #8c2d19;
-  border-bottom: 1px solid #e6d5c3;
-  padding-bottom: 5px;
+  color: oklch(43% 0.14 32); /* Color terracota en OKLCH */
+  margin-top: 1rem; /* Espacio por encima */
+  margin-bottom: 0.5rem; /* Espacio por debajo */
+  padding-bottom: 0.25rem; /* Un poco de espacio antes de la línea */
+  border-bottom: 0.0625rem solid #e6d5c3; /* Línea decorativa debajo del título */
 }
 
-/* Imágenes de recetas */
+/* Imágenes de los platos dentro de main */
 main img {
-  max-width: 100%;
-  height: auto;
-  border-radius: 8px;
+  display: block; /* La pongo como bloque para poder centrarla */
+  max-width: 100%; /* Que no se pase del ancho de la caja */
+  height: auto; /* Que no se deforme */
+  margin: 0.75rem auto; /* Centro la foto horizontalmente */
+  border-radius: 0.5rem; /* Esquinas redondeadas */
 }
 
-/* Formularios (contacto, reserva, reseña) */
+/* Listas con viñetas (como los ingredientes) */
+main ul {
+  list-style-type: square; /* Cambio el círculo por defecto por un cuadrado */
+  padding-left: 1.5em; /* Meto la lista un poco hacia dentro */
+  margin-bottom: 1rem; /* Espacio después de la lista */
+}
+
+/* Listas numeradas (pasos de las recetas) */
+main ol {
+  padding-left: 1.5em; /* Sangría izquierda en em */
+  margin-bottom: 1rem; /* Separación por debajo */
+}
+
+/* Párrafos dentro de los formularios */
 form p {
-  margin-bottom: 15px;
+  margin-bottom: 0.9rem; /* Separo cada campo del formulario */
 }
 
+/* Etiquetas de los formularios */
 label {
-  font-weight: bold;
+  font-weight: bold; /* Pongo el nombre del campo en negrita */
+  font-size: 0.95rem; /* Tamaño de letra en rem */
 }
 
+/* Cajas de texto, desplegables y áreas de mensaje */
 input,
 select,
 textarea {
-  width: 100%;
-  max-width: 450px;
-  padding: 8px;
-  margin-top: 5px;
-  border: 1px solid #c9b5a0;
-  border-radius: 5px;
-  font-family: inherit;
-  box-sizing: border-box;
+  width: 100%; /* Ocupan todo el ancho disponible */
+  max-width: 28rem; /* Pero sin pasarse de este ancho */
+  padding: 0.5em; /* Espacio por dentro para escribir cómodo */
+  margin-top: 0.3em; /* Lo separo un poco de su etiqueta */
+  border: 0.08em solid rgb(201, 181, 160); /* Borde en RGB */
+  border-radius: 0.3em; /* Esquinas redondeadas */
+  font-family: inherit; /* Uso la misma letra que el resto de la web */
+  font-size: 1rem; /* Tamaño normal en rem */
 }
 
+/* Botones de enviar */
 button {
-  background-color: #8c2d19;
-  color: #ffffff;
-  border: none;
-  padding: 10px 20px;
-  font-size: 15px;
-  font-weight: bold;
-  border-radius: 5px;
-  cursor: pointer;
+  background-color: oklch(43% 0.14 32); /* Fondo terracota en OKLCH */
+  color: #ffffff; /* Letra blanca en hexadecimal */
+  border: 0.125rem solid rgb(107, 32, 16); /* Borde en RGB */
+  padding: 0.6em 1.2em; /* Tamaño del botón con relleno en em */
+  font-size: 1rem; /* Tamaño de letra del botón */
+  font-weight: bold; /* Texto en negrita */
+  border-radius: 0.35em; /* Bordes redondeados */
+  cursor: pointer; /* Pongo la manita al pasar el ratón */
 }
 
+/* Efecto al pasar el ratón por el botón */
 button:hover {
-  background-color: #6b2010;
+  background-color: rgb(107, 32, 16); /* Oscurezco el botón en RGB */
 }
 
-/* Tabla de horarios */
+/* Tabla del horario */
 table {
-  width: 100%;
-  border-collapse: collapse; /* Une los bordes de las celdas */
-  margin-top: 15px;
+  width: 100%; /* Que ocupe todo el ancho del main */
+  border-collapse: collapse; /* Junto los bordes para que no salgan dobles */
+  margin-top: 1rem; /* Separación por arriba */
 }
 
+/* Celdas de la tabla */
 th,
 td {
-  border: 1px solid #d8c3ad;
-  padding: 10px;
-  text-align: left;
+  border: 0.0625rem solid #d8c3ad; /* Borde de cada celda */
+  padding: 0.65em 0.8em; /* Espacio interior de las celdas */
+  text-align: left; /* Texto alineado a la izquierda */
 }
 
-th {
-  background-color: #8c2d19;
-  color: #ffffff;
+/* Cabecera de la tabla */
+thead th {
+  background-color: oklch(43% 0.14 32); /* Fondo terracota en OKLCH */
+  color: #ffffff; /* Letras blancas */
 }
 
-tr:nth-child(even) {
-  background-color: #faf6f0; /* Alterna color en filas pares */
+/* Filas impares de la tabla */
+tbody tr:nth-child(odd) {
+  background-color: #ffffff; /* Fondo blanco para las impares */
 }
 
-/* Pie de página */
-footer {
-  text-align: center;
-  padding: 15px;
-  margin-top: 30px;
-  background-color: #2b2118;
-  color: #ffffff;
-  font-size: 14px;
+/* Filas pares de la tabla */
+tbody tr:nth-child(even) {
+  background-color: rgb(250, 246, 240); /* Fondo crema suave para las pares */
+}
+
+/* Efecto hover en las filas del horario */
+tbody tr:hover {
+  background-color: oklch(88% 0.05 45); /* Cambio el color de la fila al pasar el ratón */
+}
+
+/* Clase para centrar textos donde haga falta */
+.centrado {
+  text-align: center; /* Centra el texto */
+}
+
+/* Clase para destacar algún aviso o nota */
+.destacado {
+  background-color: rgb(252, 151, 0); /* Fondo suave en RGB */
+  padding: 0.75rem; /* Relleno interior */
+  border-left: 0.25rem solid oklch(43% 0.14 32); /* Borde grueso a la izquierda en OKLCH */
+  margin: 1rem 0; /* Margen arriba y abajo */
+}
+
+/* ID para el pie de página del restaurante */
+#pie-restaurante {
+  text-align: center; /* Centro el texto del copyright */
+  padding: 1rem; /* Espacio por dentro */
+  margin-top: 2rem; /* Separación respecto al contenido de arriba */
+  border-top: 0.125rem solid rgb(140, 45, 25); /* Borde superior en RGB */
+  background-color: rgb(43, 33, 24); /* Fondo marrón oscuro en RGB */
+  color: #ffffff; /* Letra en blanco */
+  font-size: 0.9rem; /* Letra un poco más pequeña */
 }
