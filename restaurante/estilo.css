@@ -179,7 +179,7 @@ tbody tr:nth-child(odd) {
 
 /* Filas pares de la tabla */
 tbody tr:nth-child(even) {
-  background-color: rgb(250, 246, 240); /* Fondo crema suave para las pares */
+  background-color: rgb(255, 230, 190); /* Fondo crema suave para las pares */
 }
 
 /* Efecto hover en las filas del horario */
